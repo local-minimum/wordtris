@@ -4,10 +4,8 @@
 [ext_resource path="res://Prefabs/GridLabel.cs" type="Script" id=2]
 
 [node name="GridLabel" type="Label"]
-anchor_right = 0.15
-anchor_bottom = 0.13
-margin_right = 7.0
-margin_bottom = -4.0
+margin_right = 97.0
+margin_bottom = 100.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 1
